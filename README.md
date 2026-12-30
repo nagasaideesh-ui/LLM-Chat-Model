@@ -4,7 +4,7 @@ A beginner-friendly **AI Chat Application** built with **Python**, **Streamlit**
 
 - **Author:** P. Nagasaideesh
 - **GitHub Repository:** [https://github.com/nagasaideesh-ui/LLM-Chat-Model](https://github.com/nagasaideesh-ui/LLM-Chat-Model)
-- **Live Website:** `https://<your-app-name>.streamlit.app` *(replace after deploying)*
+- **Live Website (Netlify):** [https://nagasaideesh-ai-chat.netlify.app](https://nagasaideesh-ai-chat.netlify.app)
 
 ---
 
